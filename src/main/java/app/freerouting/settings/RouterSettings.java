@@ -170,9 +170,11 @@ public class RouterSettings implements Serializable, Cloneable {
 
     // additional costs against preferred direction with 1 digit behind the decimal
     // point.
-    double horizontal_add_costs_against_preferred_dir = 0.1 * Math.round(10 * horizontal_width / vertical_width);
+    //double horizontal_add_costs_against_preferred_dir = 0.1 * Math.round(10 * horizontal_width / vertical_width);
+    double horizontal_add_costs_against_preferred_dir = 0.1;
 
-    double vertical_add_costs_against_preferred_dir = 0.1 * Math.round(10 * vertical_width / horizontal_width);
+    //double vertical_add_costs_against_preferred_dir = 0.1 * Math.round(10 * vertical_width / horizontal_width);
+    double vertical_add_costs_against_preferred_dir = 0.1;
 
     // make more horizontal preferred direction, if the board is horizontal.
 
